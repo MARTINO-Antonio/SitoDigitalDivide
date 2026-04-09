@@ -1,0 +1,321 @@
+:root
+{
+    --font-titoli: "Courier New", monospace;
+    --font-paragrafo: Arial, sans-serif;
+    --grandezza-h1: 4rem;
+    --grandezza-h2: 2rem;
+    --grandezza-h3: 1.5rem;
+    --grandezza-par: 1.25rem;
+    --colore-contenitori: #161616e0;
+    --colore-testo: white;
+    --colore-accento: #33cc36;
+    --colore-link: #33cccc;
+    --ombra: 0 10px 20px rgba(0, 0, 0, 0.3);
+    --padding: 1.5%;
+    --raggio-bordi: 10px;
+}
+
+/* Ho preso spunto da "https://alvarotrigo.com/blog/animated-backgrounds-css/" per lo sfondo e poi l'ho implementato anche per l'h1 e i buttons */
+@keyframes color
+{
+    0%   { background: #33CCCC; }
+    20%  { background: #33CC36; }
+    40%  { background: #B8CC33; }
+    60%  { background: #FCCA00; }
+    80%  { background: #33CC36; }
+    100% { background: #33CCCC; }
+}
+
+@keyframes text
+{
+    0%   { color: #33CCCC; }
+    20%  { color: #33CC36; }
+    40%  { color: #B8CC33; }
+    60%  { color: #FCCA00; }
+    80%  { color: #33CC36; }
+    100% { color: #33CCCC; }
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body
+{
+    font-family: var(--font-paragrafo);
+    color: var(--colore-testo);
+    font-size: var(--grandezza-par);
+    padding: var(--padding);
+    text-align: justify;
+
+    background: #33CCCC;
+    animation: color 9s infinite linear;
+}
+
+#container
+{
+    background: var(--colore-contenitori);
+    border-radius: var(--raggio-bordi);
+    box-shadow: var(--ombra);
+    padding: var(--padding);
+    max-width: 1200px;
+    margin: auto;
+}
+
+header
+{
+    background: var(--colore-contenitori);
+    border-radius: var(--raggio-bordi);
+    padding: var(--padding);
+    margin-bottom: 4rem;
+    text-align: center;
+}
+
+h1
+{
+    font-family: var(--font-titoli);
+    font-size: var(--grandezza-h1);
+    margin-bottom: 2rem;
+    color: #33CCCC;
+    animation: text 9s infinite linear;
+}
+
+h2
+{
+    font-family: var(--font-titoli);
+    font-size: var(--grandezza-h2);
+}
+
+nav input[type="radio"]
+{
+    display: none;
+}
+
+nav label
+{
+    display: inline-block;
+    padding: 10px 45px;
+    border-radius: 10px 10px 0 0;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+nav label:hover
+{
+    background: #1f1f1f;
+    transition: 0.3s;
+}
+
+nav input:checked + label
+{
+    background: var(--colore-contenitori);
+    color: var(--colore-accento);
+    font-weight: bold;
+}
+
+#REGISTRATI
+{
+    color: black;
+    background: #33CCCC;
+    animation: color 9s infinite linear;
+    padding: 10px 20px;
+    border-radius: var(--raggio-bordi);
+}
+
+main
+{
+    background: var(--colore-contenitori);
+    padding: var(--padding);
+    border-radius: 0 var(--raggio-bordi) var(--raggio-bordi);
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+section
+{
+    padding: var(--padding);
+}
+
+h3
+{
+    font-family: var(--font-titoli);
+    font-size: var(--grandezza-h3);
+    color: var(--colore-accento);
+    margin-bottom: 1rem;
+    padding: 0 0 0 1rem;
+    border-left: 3px solid var(--colore-accento);
+}
+
+ol
+{
+    padding-top: 1rem;
+    padding-left: 1rem;
+}
+
+ol li
+{
+    padding-left: 1rem;
+    position: relative;
+}
+
+ul
+{
+    padding-left: 1rem;
+}
+
+ul li
+{
+    margin-bottom: 1rem;
+    padding-left: 1rem;
+    position: relative;
+}
+
+.image-container
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+    padding: var(--padding);
+    border-radius: var(--raggio-bordi);
+}
+
+.image-container img
+{
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--raggio-bordi);
+}
+
+#form
+{
+    display: flex;
+    justify-content: center;
+    background: #333333 /*src("immagine-registrazione.jpg") no-repeat*/;
+    padding: var(--padding);
+    border-radius: var(--raggio-bordi);
+}
+
+.form-container
+{
+    width: 100%;
+    max-width: 500px;
+    color: white;
+}
+
+.form-container h2
+{
+    text-align: center;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+label
+{
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: inline-block;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select,
+input[type="radio"],
+input[type="checkbox"]
+{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input[type="radio"],
+input[type="checkbox"]
+{
+    width: auto;
+    display: inline-block;
+}
+
+button
+{
+    width: 100%;
+    padding: var(--padding);
+    background: #33CCCC;
+    color: white;
+    border: none;
+    border-radius: var(--raggio-bordi);
+    cursor: pointer;
+    font-size: var(--grandezza-par);
+    margin-bottom: 1rem;
+}
+
+button:hover
+{
+    background: #33CCCC;
+    animation: color 9s infinite linear;
+}
+
+.form-group { margin-bottom: 20px; }
+
+.form-group.radio-group
+{
+    display: flex;
+    justify-content: space-between;
+}
+
+.terms { font-size: 14px; }
+
+.terms input
+{
+    width: auto;
+    display: inline-block;
+}
+
+#feedback
+{
+    width: 100%;
+    max-width: 500px;
+    color: white;
+    background: #333333;
+    padding: var(--padding);
+    border-radius: var(--raggio-bordi);
+}
+
+#feedback p
+{
+    margin: 5px 0;
+    line-height: 1.6;
+}
+
+footer
+{
+    background: var(--colore-contenitori);
+    border-radius: var(--raggio-bordi);
+    padding: var(--padding);
+    text-align: center;
+}
+
+.popup
+{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.popup-content
+{
+    background-color: var(--colore-contenitori);
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+}

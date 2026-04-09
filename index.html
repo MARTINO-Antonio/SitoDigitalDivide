@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>IL DIGITAL DIVIDE</title>
+        <meta name="author" content="Antonio MARTINO">
+        <link rel="stylesheet" href="style.css">
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    </head>
+    <body>
+        <div id="container">
+            <header>
+                <h1>IL DIGITAL DIVIDE</h1>
+                <h2>Cosa significa, quali problemi può portare e come possiamo sconfiggerlo</h2>
+            </header>
+
+            <nav>
+                <input type="radio" name="tabs" id="Home" checked>
+                <label for="Home">Home</label>
+
+                <input type="radio" name="tabs" id="Cause">
+                <label for="Cause">Cause</label>
+
+                <input type="radio" name="tabs" id="Conseguenze">
+                <label for="Conseguenze">Conseguenze</label>
+
+                <input type="radio" name="tabs" id="Grafici">
+                <label for="Grafici">Grafici</label>
+
+                <input type="radio" name="tabs" id="Soluzioni">
+                <label for="Soluzioni">Soluzioni</label>
+
+                <input type="radio" name="tabs" id="Registrati">
+                <label for="Registrati" id="REGISTRATI">REGISTRATI</label>
+            </nav>
+
+            <main>
+                <!-- Home -->
+                <div class="content" data-for="Home">
+                    <section>
+                        <h3>Che cos'è il Digital Divide?</h3>
+                        <p>
+                            Il <strong>Digital Divide</strong> è la disuguaglianza nell’accesso e nell’utilizzo delle tecnologie digitali – computer, smartphone, tablet e connessione a Internet – che crea differenze nel modo in cui individui, gruppi o intere comunità possono accedere a informazioni, servizi e opportunità offerte dall’era digitale. Chi ne è escluso rischia svantaggi nell’istruzione, nel lavoro, nella partecipazione civica e nell’accesso a servizi essenziali (sanità, e-commerce, ecc.).
+                        </p>
+                    </section>
+
+                    <section>
+                        <h3>Quando è nato il termine Digital Divide?</h3>
+                        <p>
+                            Il termine “digital divide” compare per la prima volta nei primi anni ’90 negli Stati Uniti: studi dell’epoca segnalavano aumenti di dotazione di PC concentrati in alcuni gruppi sociali ed etnici. Il concetto si è affermato a livello politico e mediatico quando il presidente Bill Clinton e il vicepresidente Al Gore lo citarono in un discorso del 1996, ponendo l’attenzione sulla disparità di accesso ai servizi telematici tra ricchi e poveri negli USA.
+                        </p>
+                    </section>
+
+                    <div class="image-container">
+                        <img src="copertina.jpg" alt="Digital Divide">
+                    </div>
+                </div>
+
+                <!-- Cause -->
+                <div class="content" data-for="Cause">
+                    <section>
+                        <h3>Cause Principali</h3>
+                        <p>
+                            Le cause del digital divide sono molteplici e possono variare a seconda del contesto geografico e socio-economico. Alcune delle principali cause includono:
+                            <ol>
+                                <li><strong>Fattori economici:</strong>
+                                    <br>
+                                    <ul>
+                                        <li>In molti paesi in via di sviluppo il costo di dispositivi e abbonamenti supera il 50–100% del reddito medio annuo.</li>
+                                        <li>In Italia circa il 2% delle famiglie con figli non ha Internet per motivi di costo, il doppio della media UE.</li>
+                                        <li>Famiglie a basso reddito spesso condividono un unico dispositivo o usano solo connessioni mobili limitate.</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Infrastrutture carenti:</strong>
+                                    <br>
+                                    <ul>
+                                        <li>In Italia, nel 2024 il 30% delle abitazioni non è raggiunto dalla rete FTTH; per le PMI la percentuale sale al 41%.</li>
+                                        <li>In molte aree rurali e remote, l'accesso a Internet ad alta velocità è limitato o inesistente.</li>
+                                        <li>Le reti di telecomunicazioni non sono sempre in grado di supportare la domanda crescente di connettività.</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Competenze digitali insufficienti:</strong>
+                                    <br>
+                                    <ul>
+                                        <li>Solo il 45,8% degli adulti italiani possiede competenze digitali di base (ultimo posto in Europa).</li>
+                                        <li>Tra i giovani (16–24 anni) il livello è al 59%, mentre tra gli adulti (25–54 anni) al 54%.</li>
+                                        <li>Tra gli over 65, il 67,4% non sa usare Internet, restando escluso da servizi come il fascicolo sanitario digitale.</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Barriere culturali e linguistiche:</strong> Le differenze culturali e linguistiche possono ostacolare l'accesso e l'uso delle tecnologie digitali.</li>
+                            </ol>
+                        </p>
+                    </section>
+
+                    <div class="image-container">
+                        <img src="cause-divari.jpg" alt="Cause del Digital Divide">
+                    </div>
+                </div>
+
+                <!-- Conseguenze -->
+                <div class="content" data-for="Conseguenze">
+                    <section>
+                        <h3>Conseguenze del divario digitale</h3>
+                        <p>
+                            Il digital divide ha conseguenze significative su vari aspetti della vita quotidiana, tra cui:
+                            <ol>
+                                <li><strong>Vita quotidiana e comunicazione:</strong>
+                                    <br>
+                                    <ul>
+                                        <li>Impossibilità di usare email, social network, videochiamate: isolamento sociale.</li>
+                                        <li>Difficoltà nell’home banking, smart working, domotica di base.</li>
+                                        <li>Durante la pandemia, molti si sono affidati a connessioni dati mobili di bassa qualità o hanno visto cancellarsi opportunità di lavoro e studio.</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Impatto economico:</strong>
+                                    <br>
+                                    <ul>
+                                        <li>Ogni aumento del 10% nella penetrazione di Internet mobile corrisponde a un incremento dell’1,5–1,6% del PIL pro capite.</li>
+                                        <li>Senza competenze digitali, si rischia l’esclusione finanziaria: impossibilità di usare servizi bancari e di pagamento online.</li>
+                                        <li>L’Organizzazione Mondiale del Lavoro stima che entro il 2030 il 60% dei lavoratori dovrà riqualificarsi per mansioni digitali.</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Istruzione:</strong>
+                                    <br>
+                                    <ul>
+                                        <li>L’ISTAT segnala che l’8% degli studenti italiani è rimasto completamente escluso dalla DAD durante il lockdown; la percentuale sale al 23% per gli studenti con disabilità.</li>
+                                        <li>Mancanza di dispositivi e banda per famiglie numerose: educazione di qualità diseguale, con gap generazionali</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Partecipazione democratica</strong>
+                                    <br>
+                                    <ul>
+                                        <li>Il 75% dei parlamenti nei paesi a basso reddito considera la mancanza di Internet un ostacolo alla partecipazione pubblica (contro il 6% nei paesi ricchi).</li>
+                                        <li>Chi ha scarse competenze digitali è più vulnerabile alle fake news e ai deepfake, minando la fiducia nelle istituzioni.</li>
+                                    </ul>
+                                </li>
+                            </ol>
+                        </p>
+                    </section>
+
+                    <div class="image-container">
+                        <img src="europa-uso-pc-internet.jpg" alt="Grafico utilizzo PC e Internet in Europa">
+                    </div>
+                </div>
+
+                <!-- Grafici -->
+                <div class="content" data-for="Grafici">
+
+                    <section>
+                        <h3>Accesso a Internet per area geografica</h3>
+                        <canvas id="graficoAccessoInternet"></canvas>
+                    </section>
+
+                    <section>
+                        <h3>Competenze digitali per fascia d’età</h3>
+                        <canvas id="graficoCompetenzeDigitali"></canvas>
+                    </section>
+
+                    <div class="image-container">
+                        <img src="mappa-mondiale.png" alt="Percentuale di accesso ad internet nei vari Paesi">
+                    </div>
+                </div>
+
+                <!-- Soluzioni -->
+                <div class="content" data-for="Soluzioni">
+                    <section>
+                        <h3>Soluzioni al Digital Divide</h3>
+                        <p>
+                            Per affrontare il digital divide, è fondamentale adottare un approccio integrato che coinvolga governi, aziende e organizzazioni non governative. Alcune soluzioni includono:
+                            <ol>
+                                <li><strong>Potenziare le infrastrutture</strong>
+                                    <br>
+                                    <ul>
+                                        <li>Banda larga gigabit in tutta Europa entro il 2030 (finanziamenti UE).</li>
+                                        <li>Piani italiani “Italia a 1 Giga” (€ 3,8 mld) e “Italia 5G” (€ 2,02 mld) per connettere aree bianche e grigie.</li>
+                                        <li>Tecnologie alternative: Fixed Wireless Access (FWA), collegamenti satellitari, reti “neutral host” su infrastrutture esistenti (ferrovie, strade).</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Formazione e alfabetizzazione digitale:</strong>
+                                    <br>
+                                    <ul>
+                                        <li>Centri di Facilitazione Digitale (PNRR): spazi di formazione per cittadini.</li>
+                                        <li>Piano Nazionale Scuola Digitale: digital coach nelle scuole e finanziamenti per device.</li>
+                                        <li>Iniziative private (es. “Spaceshelter” di Google ed Euroconsumers) per diffondere competenze tra giovani e anziani.</li>
+                                        <li>Fondi e crediti d’imposta per corsi rivolti a NEET, disoccupati e categorie svantaggiate.</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Inclusione sociale e politiche attive:</strong>
+                                    <br>
+                                    <ul>
+                                        <li>Tariffe agevolate e bonus Internet per famiglie a basso reddito o pensionati.</li>
+                                        <li>Modem e dispositivi gratuiti tramite progetti di solidarietà digitale (durante il COVID).</li>
+                                        <li>Coinvolgimento di Regioni e Comuni con bandi per estendere la banda larga nei territori più isolati.</li>
+                                        <li>Digital Skills and Jobs Coalition: alleanza UE tra governi, imprese e ONG per promuovere competenze digitali.</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Innovazioni tecnologiche:</strong>
+                                    <br>
+                                    <ul>
+                                        <li>Soluzioni emergenti: droni e palloni stratosferici (High Altitude Platform), progetti di computer a basso costo (One Laptop per Child).</li>
+                                        <li>Piattaforme digitali con interfacce semplificate, servizi multilingua e assistenza integrata per utenti con basso livello di alfabetizzazione.</li>
+                                    </ul>
+                                </li>
+                            </ol>
+                        </p>
+                    </section>
+
+                    <div class="image-container">
+                        <img src="unione-persone-digital-divide.jpg" alt="Come possiamo sconfiggere il digital divide">
+                    </div>
+                </div>
+
+                <!-- REGISTRATI -->
+                <div class="content" data-for="Registrati">
+                    <div id="form">
+                        <div class="form-container">
+                            <h2>Registrati</h2>
+                            <form action="#">
+                                <div class="form-group">
+                                    <label for="nome">Nome:</label>
+                                    <input type="text" id="nome" name="nome" placeholder="Inserisci il tuo nome" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Email:</label>
+                                    <input type="email" id="email" name="email" placeholder="Inserisci la tua email" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="password">Password:</label>
+                                    <input type="password" id="password" name="password" placeholder="Crea una password" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="confirmaPassword">Conferma Password:</label>
+                                    <input type="password" id="confirmaPassword" name="confirmaPassword" placeholder="Conferma la tua password" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="paese">Paese:</label>
+                                        <select id="paese" name="paese" required>
+                                        <option value="italia">Italia</option>
+                                        <option value="spagna">Spagna</option>
+                                        <option value="francia">Francia</option>
+                                        <option value="germania">Germania</option>
+                                        <option value="regnoUnito">Regno Unito</option>
+                                        <option value="portogallo">Portogallo</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group radio-group">
+                                    <label>Sesso:</label>
+                                    <div>
+                                        <label for="maschio">
+                                            <input type="radio" id="maschio" name="sesso" value="maschio"> Maschio
+                                        </label>
+                                        <label for="femmina">
+                                            <input type="radio" id="femmina" name="sesso" value="femmina"> Femmina
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="form-group terms">
+                                    <label for="termini">
+                                    <input type="checkbox" id="termini" name="termini" required>
+                                    Accetto i termini e le condizioni
+                                    </label>
+                                </div>
+
+                                <button type="submit">Registrati</button>
+                                <button type="button" id="showFeedbackBtn">Mostra Feedback</button>
+                            </form>
+                            <div id="feedback"></div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <footer>
+                <p>&copy; 2025 Antonio MARTINO - Tutti i diritti riservati</p>
+            </footer>
+        </div>
+
+        <div id="popupRegistrazione" class="popup">
+            <div class="popup-content">
+                <p>Registrazione completata con successo!</p>
+                <br>
+                <button id="chiudiPopup">OK</button>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
